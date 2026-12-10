@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="-100 -100 200 200">
+  <defs>
+    <path id="petal" d="M0,-18 C10,-30 10,-50 0,-62 C-10,-50 -10,-30 0,-18 Z"/>
+    <path id="petal2" d="M0,-66 C7,-74 7,-84 0,-92 C-7,-84 -7,-74 0,-66 Z"/>
+  </defs>
+  <g id="lotus" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <circle r="12"/>
+    <circle r="5" fill="currentColor" stroke="none"/>
+    <g>
+      <use xlink:href="#petal" href="#petal"/>
+      <use xlink:href="#petal" href="#petal" transform="rotate(45)"/>
+      <use xlink:href="#petal" href="#petal" transform="rotate(90)"/>
+      <use xlink:href="#petal" href="#petal" transform="rotate(135)"/>
+      <use xlink:href="#petal" href="#petal" transform="rotate(180)"/>
+      <use xlink:href="#petal" href="#petal" transform="rotate(225)"/>
+      <use xlink:href="#petal" href="#petal" transform="rotate(270)"/>
+      <use xlink:href="#petal" href="#petal" transform="rotate(315)"/>
+    </g>
+    <circle r="64" stroke-dasharray="1 7"/>
+    <g>
+      <use xlink:href="#petal2" href="#petal2"/>
+      <use xlink:href="#petal2" href="#petal2" transform="rotate(22.5)"/>
+      <use xlink:href="#petal2" href="#petal2" transform="rotate(45)"/>
+      <use xlink:href="#petal2" href="#petal2" transform="rotate(67.5)"/>
+      <use xlink:href="#petal2" href="#petal2" transform="rotate(90)"/>
+      <use xlink:href="#petal2" href="#petal2" transform="rotate(112.5)"/>
+      <use xlink:href="#petal2" href="#petal2" transform="rotate(135)"/>
+      <use xlink:href="#petal2" href="#petal2" transform="rotate(157.5)"/>
+      <use xlink:href="#petal2" href="#petal2" transform="rotate(180)"/>
+      <use xlink:href="#petal2" href="#petal2" transform="rotate(202.5)"/>
+      <use xlink:href="#petal2" href="#petal2" transform="rotate(225)"/>
+      <use xlink:href="#petal2" href="#petal2" transform="rotate(247.5)"/>
+      <use xlink:href="#petal2" href="#petal2" transform="rotate(270)"/>
+      <use xlink:href="#petal2" href="#petal2" transform="rotate(292.5)"/>
+      <use xlink:href="#petal2" href="#petal2" transform="rotate(315)"/>
+      <use xlink:href="#petal2" href="#petal2" transform="rotate(337.5)"/>
+    </g>
+    <circle r="96"/>
+  </g>
+</svg>
